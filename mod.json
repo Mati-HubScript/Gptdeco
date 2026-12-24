@@ -1,0 +1,17 @@
+{
+  "geode": "v6.1.0",
+  "gd": {
+    "win": "2.2091",
+    "android": "2.2091"
+  },
+  "id": "aidecorator.mod",
+  "name": "AI Decorator",
+  "version": "v0.2.0",
+  "developer": "AI Decorator Team",
+  "description": "Import ChatGPT-generated Geometry Dash object plans in the level editor.",
+  "tags": [
+    "editor",
+    "utility",
+    "enhancement"
+  ]
+}
