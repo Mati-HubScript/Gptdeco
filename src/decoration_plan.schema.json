@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AI Decorator ChatGPT Import Plan",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "mode",
+    "style",
+    "gdObjects"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "mode": {
+      "enum": [
+        "selection",
+        "whole-level"
+      ]
+    },
+    "style": {
+      "type": "string",
+      "maxLength": 120
+    },
+    "gdObjects": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1000000,
+      "description": "Native Geometry Dash serialized object data. Objects separated by semicolons."
+    }
+  },
+  "additionalProperties": false
+}
